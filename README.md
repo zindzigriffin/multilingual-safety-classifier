@@ -1,5 +1,5 @@
 # Multilingual Content Safety Classifier
-### Fine-tuning XLM-RoBERTa for hate speech detection across languages — with a fairness audit layer that measures whether safety works equally for everyone
+### Fine-tuning XLM-RoBERTa for hate speech detection across languages with a fairness audit layer that measures whether safety works equally for everyone
 
 Can a content safety model that performs well in English be trusted to protect users in Arabic, French, and German?
 
@@ -7,7 +7,7 @@ Can a content safety model that performs well in English be trusted to protect u
 
 ## What This Is
 
-At its core this is a multilingual fine-tuning study not of model outputs in isolation but of model fairness across linguistic communities. The question is not whether the model classifies hate speech. It is whether the model classifies it *equally well* regardless of what language the speaker uses and if not, which communities are being underprotected and why.
+At its core this is a multilingual fine-tuning study not of model outputs in isolation but of model fairness across linguistic communities. The question is not whether the model classifies hate speech. It is whether the model classifies it equally well regardless of what language the speaker uses and if not, which communities are being underprotected and why.
 
 This repository contains:
 
